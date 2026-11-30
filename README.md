@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on a horror game with an original story.<br>👯 I’m looking to collaborate on many projects in the future<br>⚡ Fun fact: I've been programming since I was 10.
+🔭 I’m currently working on a standalone kernel and operating system from scratch using freestanding C and assembly.<br>👯 I’m looking to collaborate on many projects in the future<br>⚡ Fun fact: I've been programming since I was 10.
 
 
 # 💻 Tech Stack:
