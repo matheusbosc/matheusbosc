@@ -22,8 +22,7 @@ I'm a programmer interested in low-level systems, software engineering, and unde
 
 ### Featured Projects
 
-- **Operating System** — A custom x86_64 operating system built from the ground up.
-- **BankCore** — A C++ banking application using PostgreSQL.
+- **LumaOS** — A custom x86_64 operating system built from the ground up.
 - **Chat++** — A messaging application built with modern C++.
 
 ### Beyond Programming
